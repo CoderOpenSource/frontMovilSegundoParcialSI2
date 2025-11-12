@@ -1,0 +1,1 @@
+ C:\\Users\\samue\\Downloads\\PRIMER\ PARCIAL\ FRONT\ MOVIL\\sistema_creditos_app\\.dart_tool\\flutter_build\\e3072f0035512642493397e91e2d3793\\native_assets.json: 
